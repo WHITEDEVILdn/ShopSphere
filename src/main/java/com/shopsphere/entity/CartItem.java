@@ -1,0 +1,21 @@
+package com.shopsphere.entity;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "cart_items")
+public class CartItem extends TimedEntity {
+
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    private User user;
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    private Product product;
+    private int quantity;
+
+    public User getUser() { return user; }
+    public void setUser(User user) { this.user = user; }
+    public Product getProduct() { return product; }
+    public void setProduct(Product product) { this.product = product; }
+    public int getQuantity() { return quantity; }
+    public void setQuantity(int quantity) { this.quantity = quantity; }
+}

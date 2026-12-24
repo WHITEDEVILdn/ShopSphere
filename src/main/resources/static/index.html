@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopSphere | Discover your everyday favourites</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="shop-header"><a class="logo" href="/">Shop<b>Sphere</b></a><a class="top-link" href="#catalogue">Products</a><input id="topSearch" type="search" placeholder="Search for products…" aria-label="Search catalogue"><button id="saved" type="button" aria-pressed="false">♡ Saved</button><nav id="nav"></nav><button id="theme" type="button" aria-label="Toggle colour theme">☾</button></header>
+  <main>
+    <section class="hero" data-slide="0" aria-label="Shop highlights">
+      <div class="hero-copy"><p class="eyebrow">NEW ARRIVALS</p><h1 id="heroTitle">Upgrade your lifestyle.</h1><p id="heroText">Electronics, fashion, home & more.</p><a class="hero-link" href="#catalogue">Explore products →</a></div>
+      
+      <div class="hero-controls"><button id="heroPrev" aria-label="Previous banner">←</button><button id="heroNext" aria-label="Next banner">→</button></div>
+    </section>
+    <section id="catalogue"><p class="eyebrow">EXPLORE THE COLLECTION</p><h2>Shop by category</h2><div id="categories" class="categories"></div>
+    <div class="catalogue-layout"><aside><h2>Filters</h2>
+    <form id="filters" class="bar">
+      <input name="search" placeholder="Search products" aria-label="Search products" type="search">
+      <select name="categoryId" aria-label="Category"><option value="">All categories</option></select>
+      <input name="minPrice" type="number" min="0" placeholder="Min ₹" aria-label="Minimum price">
+      <input name="maxPrice" type="number" min="0" placeholder="Max ₹" aria-label="Maximum price">
+      <select name="sort" aria-label="Sort"><option value="name">Name</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option></select>
+      <label>Availability <select id="availability"><option value="all">All products</option><option value="stock">In stock on this page</option></select></label><button>Apply</button><button type="reset" class="secondary">Clear all</button>
+    </form></aside><div class="results"><div class="results-head"><h2>Discover products</h2><button id="layout" class="secondary" type="button" aria-pressed="false">☷ List view</button></div><p id="resultCount" class="stock"></p>
+    <div id="products" class="grid" aria-live="polite"></div>
+    <div class="bar pagination"><button id="prev">Previous</button><span id="pageInfo"></span><button id="next">Next</button></div></div></div></section>
+    <dialog id="details" aria-labelledby="detailTitle"></dialog>
+  </main>
+  <p id="toast" role="status"></p>
+  <footer><strong>ShopSphere</strong><p>Discover. Shop. Enjoy.</p><small>Portfolio project · Demonstration store</small></footer>
+  <script src="/js/api.js"></script><script src="/js/shop.js"></script>
+</body>
+</html>

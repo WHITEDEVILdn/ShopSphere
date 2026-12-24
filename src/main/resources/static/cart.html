@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopSphere | Cart</title><link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header><a class="logo" href="/">Shop<b>Sphere</b></a><nav id="nav"></nav></header>
+<main>
+<h1>Your cart</h1><div id="items"></div><h2 id="total"></h2>
+<form id="checkout" class="card" hidden><h2>Delivery details</h2>
+<input name="shippingName" placeholder="Name" required maxlength="100">
+<input name="shippingPhone" placeholder="10-digit mobile" required pattern="[6-9][0-9]{9}">
+<input name="shippingAddress" placeholder="Address" required maxlength="255">
+<input name="shippingCity" placeholder="City" required><input name="shippingState" placeholder="State" required>
+<input name="shippingPincode" placeholder="PIN code" required pattern="[1-9][0-9]{5}">
+<input name="couponCode" placeholder="Coupon code (optional)" maxlength="30">
+<select name="paymentMethod"><option value="CASH_ON_DELIVERY">Cash on Delivery</option><option value="SIMULATED_ONLINE">Online payment (demo, no money taken)</option></select>
+<button>Place order</button></form>
+</main>
+<p id="toast" role="status"></p>
+<footer>ShopSphere · Discover. Shop. Enjoy.</footer>
+<script src="/js/api.js"></script><script src="/js/cart.js"></script>
+</body>
+</html>
