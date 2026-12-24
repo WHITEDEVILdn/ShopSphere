@@ -24,13 +24,13 @@ The project demonstrates practical full-stack development,
 REST API integration, relational database management,
 transaction handling and responsive web design.
 
-## Key Features
-
 ## Application Preview
 
 ### Homepage
 
 ![ShopSphere Homepage](docs/screenshots/homepage.png)
+
+## Key Features
 
 ### Customer Features
 
