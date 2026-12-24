@@ -26,6 +26,12 @@ transaction handling and responsive web design.
 
 ## Key Features
 
+## Application Preview
+
+### Homepage
+
+![ShopSphere Homepage](docs/screenshots/homepage.png)
+
 ### Customer Features
 
 - User registration and login
